@@ -1,4 +1,4 @@
-# Aqui va las funciones
+# Aqui va el menu
 
 
 from Funciones import sumar, restar, multiplicar, dividir
